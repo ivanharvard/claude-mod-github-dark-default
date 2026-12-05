@@ -1,0 +1,6 @@
+{
+  "name": "claude-mod-github-dark-default",
+  "description": "GitHub Dark Default colors for code blocks in Claude Code's terminal",
+  "owner": { "name": "ivanharvard" },
+  "plugins": [{ "name": "github-dark-code", "source": "./" }]
+}
