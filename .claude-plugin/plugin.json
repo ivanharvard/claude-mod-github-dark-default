@@ -1,1 +1,1 @@
-{ "name": "github-dark-code", "version": "0.1.0", "description": "Draws code blocks in replies with GitHub Dark Default colors" }
+{ "name": "github-dark-code", "version": "0.1.0", "description": "Draws code blocks in replies with GitHub Dark Default colors", "license": "MIT" }

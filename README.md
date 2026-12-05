@@ -39,3 +39,7 @@ In the desktop app, where `/plugin` does not run: click + next to the prompt box
 ```
 claude plugin test .
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
